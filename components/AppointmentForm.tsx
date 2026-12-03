@@ -25,7 +25,7 @@ export default function AppointmentForm() {
         {LIVE ? (
           <>
             <p className="font-display text-2xl">Thank you. We&apos;ll be in touch soon.</p>
-            <p className="mt-2 text-ink/70">A Client Specialist will reach out within one business day{clinician ? ` about scheduling with ${clinician.split(" ")[0]}` : " to match you with a clinician"}.</p>
+            <p className="mt-2 text-ink/70">A Client Specialist will reach out soon{clinician ? ` about scheduling with ${clinician.split(" ")[0]}` : " to match you with a clinician"}.</p>
           </>
         ) : (
           <>
@@ -65,6 +65,7 @@ export default function AppointmentForm() {
       <p className="text-xs leading-relaxed text-ink/65 sm:col-span-2">Please don&apos;t include health details here. We&apos;ll cover that privately when we call.</p>
       {!LIVE && <p className="rounded-xl bg-sun/60 px-4 py-2.5 text-xs text-ink/80 sm:col-span-2"><strong>Preview site:</strong> this form isn&apos;t connected yet. Requests won&apos;t be sent until launch.</p>}
       <button className="rounded-full bg-ink px-6 py-3.5 font-medium text-shell transition hover:bg-tide sm:col-span-2">Request an Appointment</button>
+      <p className="text-center text-sm text-ink/70 sm:col-span-2">Prefer our secure patient portal? <a href={site.portal} target="_blank" rel="noopener" className="font-medium text-tide underline underline-offset-2">Request through Valant</a></p>
     </form>
   );
 }

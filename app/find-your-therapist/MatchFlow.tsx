@@ -57,7 +57,7 @@ export default function MatchFlow() {
           ))}
         </div>
         <div className="mt-10 rounded-3xl bg-sand p-7 sm:flex sm:items-center sm:justify-between sm:gap-6">
-          <p className="text-ink/75">Still not sure? A Client Specialist will hand-match you, usually within one business day.</p>
+          <p className="text-ink/75">Still not sure? A Client Specialist will hand-match you with the right clinician.</p>
           <div className="mt-4 flex flex-wrap gap-3 sm:mt-0 sm:shrink-0">
             <Link href={q()} className="rounded-full bg-ink px-5 py-3 text-sm font-medium text-shell">Have us match you</Link>
             <a href={site.phoneHref} className="rounded-full px-5 py-3 text-sm font-medium ring-1 ring-ink/15">Call {site.phone}</a>

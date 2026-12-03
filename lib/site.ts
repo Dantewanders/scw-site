@@ -14,6 +14,8 @@ export const site = {
   zip: "29464",
   facebook: "https://www.facebook.com/profile.php?id=61570333900119",
   instagram: "https://www.instagram.com/seasidecounselingwellness/",
+  portal: "https://www.valant.io/prospectivepatient/SeasideCounselingandWellness",
+  hours: [["Monday – Thursday", "9 a.m. – 6 p.m."], ["Friday", "9 a.m. – 4 p.m."], ["Saturday", "By appointment"]] as [string, string][],
 };
 
 export const logo = "/img/logo.png";
@@ -86,7 +88,7 @@ export const faqs = [
   { q: "Do you take my insurance?", a: `We're in network with ${insurers.join(", ")}. If your plan isn't listed, call or email us and we'll explore options. A discounted self-pay rate is also available.` },
   { q: "How do I pick the right therapist?", a: "You don't have to. A Client Specialist learns your goals, schedule and preferences, then matches you with the clinician who fits best. If the fit isn't right, we'll help you switch, no awkwardness." },
   { q: "Can I do sessions online?", a: "Yes. Secure video sessions are available to anyone in South Carolina, with the same clinicians who see clients in our Mount Pleasant office." },
-  { q: "How soon can I be seen?", a: "Request an appointment and we'll reach out within one business day with openings." },
+  { q: "How soon can I be seen?", a: "Request an appointment online or call us, and a Client Specialist will reach out with current openings." },
   { q: "Do you offer medication management?", a: "Yes. Medication management is coordinated with your therapy, so your care team works from the same plan." },
   { q: "How long is a session?", a: "Most therapy sessions run 50–55 minutes, whether in the office, outdoors or online." },
   { q: "Do you see children and teens?", a: "Yes. Several clinicians specialize in children and adolescents, including certified play therapy." },

@@ -33,7 +33,7 @@ export function Buttons({ dark = false, label = "Request an Appointment", href =
   );
 }
 
-export function CtaBand({ title = "Ready when you are.", text = "Request an appointment and a Client Specialist will match you with the right clinician, usually within a day." }: { title?: string; text?: string }) {
+export function CtaBand({ title = "Ready when you are.", text = "Request an appointment and a Client Specialist will match you with the right clinician." }: { title?: string; text?: string }) {
   return (
     <section className="mx-auto max-w-7xl px-5 pb-24 lg:px-8">
       <div className="relative overflow-hidden rounded-[2.5rem] bg-ink px-8 py-16 text-shell sm:px-14 sm:py-20">

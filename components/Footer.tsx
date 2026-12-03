@@ -20,6 +20,7 @@ export default function Footer() {
         <div className="text-sm leading-7">
           <p className="mb-2 font-medium text-shell">Visit</p>
           <p>{site.address}<br />{site.city}</p>
+          <p className="mt-2">{site.hours.map(([d, h]) => <span key={d} className="block">{d}: {h}</span>)}</p>
           <p className="mt-2"><a href={site.phoneHref} className="hover:text-shell">{site.phone}</a><br /><a href={`mailto:${site.email}`} className="hover:text-shell">{site.email}</a></p>
         </div>
         <div className="text-sm leading-7">
