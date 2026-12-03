@@ -30,7 +30,7 @@ export default function TeamGrid({ team }: { team: Clinician[] }) {
               <Image src={p.photo} alt={`${p.name}, ${p.creds}`} width={400} height={500} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
             </div>
             <h2 className="mt-4 font-display text-xl">{p.name}</h2>
-            <p className="text-sm text-ink/55">{p.creds}{p.role ? ` · ${p.role}` : ""}</p>
+            <p className="text-sm text-ink/65">{p.creds}{p.role ? ` · ${p.role}` : ""}</p>
             <ul className="mt-3 flex flex-wrap gap-1.5">
               {p.focus.map((t) => <li key={t} className="rounded-full bg-glass/70 px-2.5 py-1 text-xs text-tide">{t}</li>)}
             </ul>

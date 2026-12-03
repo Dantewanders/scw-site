@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { services, team } from "@/lib/site";
+import { LIVE, services, site, team } from "@/lib/site";
 
 const field = "w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-[0.95rem] outline-none transition focus:border-tide focus:ring-2 focus:ring-glass";
 const label = "mb-1.5 block text-sm font-medium text-ink/80";
@@ -22,8 +22,17 @@ export default function AppointmentForm() {
   if (sent)
     return (
       <div className="rounded-2xl bg-white p-8 text-center shadow-sm">
-        <p className="font-display text-2xl">Thank you. We&apos;ll be in touch soon.</p>
-        <p className="mt-2 text-ink/70">A Client Specialist will reach out within one business day{clinician ? ` about scheduling with ${clinician.split(" ")[0]}` : " to match you with a clinician"}.</p>
+        {LIVE ? (
+          <>
+            <p className="font-display text-2xl">Thank you. We&apos;ll be in touch soon.</p>
+            <p className="mt-2 text-ink/70">A Client Specialist will reach out within one business day{clinician ? ` about scheduling with ${clinician.split(" ")[0]}` : " to match you with a clinician"}.</p>
+          </>
+        ) : (
+          <>
+            <p className="font-display text-2xl">Preview only: this request wasn&apos;t sent.</p>
+            <p className="mt-2 text-ink/70">The form goes live at launch. To book now, call <a href={site.phoneHref} className="font-medium text-tide">{site.phone}</a>.</p>
+          </>
+        )}
       </div>
     );
   return (
@@ -53,7 +62,8 @@ export default function AppointmentForm() {
         <label htmlFor="pay" className={label}>Paying with</label>
         <select id="pay" name="pay" className={field}><option>Insurance</option><option>Self-pay</option><option>Not sure</option></select>
       </div>
-      <p className="text-xs leading-relaxed text-ink/55 sm:col-span-2">Please don&apos;t include health details here. We&apos;ll cover that privately when we call.</p>
+      <p className="text-xs leading-relaxed text-ink/65 sm:col-span-2">Please don&apos;t include health details here. We&apos;ll cover that privately when we call.</p>
+      {!LIVE && <p className="rounded-xl bg-sun/60 px-4 py-2.5 text-xs text-ink/80 sm:col-span-2"><strong>Preview site:</strong> this form isn&apos;t connected yet. Requests won&apos;t be sent until launch.</p>}
       <button className="rounded-full bg-ink px-6 py-3.5 font-medium text-shell transition hover:bg-tide sm:col-span-2">Request an Appointment</button>
     </form>
   );

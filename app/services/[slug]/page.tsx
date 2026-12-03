@@ -86,14 +86,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 <Image src={p.photo} alt={`${p.name}, ${p.creds}`} width={360} height={450} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
               </div>
               <p className="mt-3 font-medium">{p.name}</p>
-              <p className="text-sm text-ink/55">{p.creds}</p>
+              <p className="text-sm text-ink/65">{p.creds}</p>
             </Link>
           ))}
         </div>
       </section>
 
       <section className="mx-auto max-w-7xl px-5 pb-20 lg:px-8">
-        <p className="text-sm text-ink/55">Other services</p>
+        <p className="text-sm text-ink/65">Other services</p>
         <div className="mt-3 flex flex-wrap gap-2.5">
           <Link href="/medication-management" className="rounded-full bg-ink px-4 py-2 text-sm text-shell">Medication Management</Link>
           {others.map((o) => <Link key={o.slug} href={o.href} className="rounded-full bg-white px-4 py-2 text-sm ring-1 ring-ink/10 hover:ring-ink/30">{o.title}</Link>)}

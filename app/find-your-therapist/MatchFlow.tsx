@@ -44,7 +44,7 @@ export default function MatchFlow() {
               <div className="flex flex-1 flex-col p-6">
                 <span className="mb-3 inline-flex w-fit items-center gap-1.5 rounded-full bg-glass px-2.5 py-1 text-xs font-medium text-tide"><span className="h-1.5 w-1.5 rounded-full bg-sea" />Accepting new clients</span>
                 <h3 className="font-display text-2xl">{p.name}</h3>
-                <p className="text-sm text-ink/55">{p.creds}{p.role ? ` · ${p.role}` : ""}</p>
+                <p className="text-sm text-ink/65">{p.creds}{p.role ? ` · ${p.role}` : ""}</p>
                 <ul className="mt-4 space-y-1.5 text-sm text-ink/75">
                   {reasons.map((r) => <li key={r} className="flex gap-2"><span className="text-sea">✓</span>{r}</li>)}
                 </ul>
@@ -72,7 +72,7 @@ export default function MatchFlow() {
       <div className="flex items-center gap-2" aria-label={`Step ${step + 1} of 3`}>
         {steps.map((_, i) => <span key={i} className={`h-1.5 flex-1 rounded-full ${i <= step ? "bg-tide" : "bg-ink/10"}`} />)}
       </div>
-      <p className="mt-6 text-sm text-ink/55">Step {step + 1} of 3</p>
+      <p className="mt-6 text-sm text-ink/65">Step {step + 1} of 3</p>
       <h2 className="mt-1 font-display text-3xl font-light tracking-tight sm:text-4xl">{steps[step]}</h2>
       <div className="mt-8 grid gap-3 sm:grid-cols-2">
         {options.map((o) => (
@@ -81,7 +81,7 @@ export default function MatchFlow() {
           </button>
         ))}
       </div>
-      {step > 0 && <button onClick={() => setStep(step - 1)} className="mt-6 text-sm text-ink/55 hover:text-ink">← Back</button>}
+      {step > 0 && <button onClick={() => setStep(step - 1)} className="mt-6 text-sm text-ink/65 hover:text-ink">← Back</button>}
     </div>
   );
 }

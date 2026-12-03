@@ -34,7 +34,7 @@ export default async function Profile({ params }: { params: Promise<{ slug: stri
           </div>
         </div>
         <div className="self-center">
-          <Link href="/team" className="text-sm text-ink/55 hover:text-ink">← Our team</Link>
+          <Link href="/team" className="text-sm text-ink/65 hover:text-ink">← Our team</Link>
           <h1 className="mt-4 font-display text-5xl font-light tracking-tight sm:text-6xl">{p.name}</h1>
           <p className="mt-2 text-lg text-tide">{p.creds}{p.role ? ` · ${p.role}` : ""}</p>
           <span className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-glass px-3 py-1 text-sm font-medium text-tide"><span className="h-1.5 w-1.5 rounded-full bg-sea" />Accepting new clients</span>
@@ -54,10 +54,10 @@ export default async function Profile({ params }: { params: Promise<{ slug: stri
                 {p.focus.map((t) => <span key={t} className="rounded-full bg-glass/70 px-3 py-1 text-sm text-tide">{t}</span>)}
               </dd>
             </div>
-            {p.personal && (
+            {(p.personal || p.candids) && (
               <div className="sm:col-span-2">
                 <dt><Eyebrow>Outside the office</Eyebrow></dt>
-                <dd className="mt-2 text-ink/70">{p.personal}</dd>
+                {p.personal && <dd className="mt-2 text-ink/70">{p.personal}</dd>}
                 {p.candids && (
                   <dd className="mt-4 grid max-w-md grid-cols-2 gap-3">
                     {p.candids.map((c, i) => (
@@ -84,7 +84,7 @@ export default async function Profile({ params }: { params: Promise<{ slug: stri
                   <Image src={o.photo} alt={`${o.name}, ${o.creds}`} width={360} height={450} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
                 </div>
                 <p className="mt-3 font-medium">{o.name}</p>
-                <p className="text-sm text-ink/55">{o.creds}</p>
+                <p className="text-sm text-ink/65">{o.creds}</p>
               </Link>
             ))}
           </div>

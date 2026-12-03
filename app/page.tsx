@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import AppointmentForm from "@/components/AppointmentForm";
 import HeroVideo from "@/components/HeroVideo";
+import PostCard from "@/components/PostCard";
+import { posts } from "@/lib/posts";
 import { faqs, heroPoster, heroVideo, insurers, services, site, team } from "@/lib/site";
 
 const steps = [
@@ -63,7 +65,7 @@ export default function Home() {
 
       <section id="insurance" className="border-y border-ink/5 bg-sand">
         <div className="mx-auto flex max-w-7xl flex-col items-center gap-5 px-5 py-8 lg:flex-row lg:justify-between lg:px-8">
-          <p className="shrink-0 text-sm font-medium uppercase tracking-[0.14em] text-ink/50">In network with</p>
+          <p className="shrink-0 text-sm font-medium uppercase tracking-[0.14em] text-ink/60">In network with</p>
           <ul className="flex flex-wrap justify-center gap-x-8 gap-y-2 text-[0.95rem] text-ink/75">
             {insurers.map((i) => <li key={i}>{i}</li>)}
           </ul>
@@ -128,13 +130,26 @@ export default function Home() {
                 <Image src={p.photo} alt={`${p.name}, ${p.creds}`} width={320} height={400} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
               </div>
               <p className="mt-3 font-medium">{p.name}</p>
-              <p className="text-sm text-ink/55">{p.creds}{p.role ? ` · ${p.role}` : ""}</p>
+              <p className="text-sm text-ink/65">{p.creds}{p.role ? ` · ${p.role}` : ""}</p>
             </Link>
           ))}
         </div>
       </section>
 
-      <div className="wave-rule mx-auto max-w-7xl" />
+      <section className="bg-sand/60">
+        <div className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
+          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div>
+              <p className="text-sm font-medium uppercase tracking-[0.14em] text-sea">Words from our therapists</p>
+              <h2 className="mt-3 font-display text-4xl font-light tracking-tight sm:text-5xl">Ideas for feeling better.</h2>
+            </div>
+            <Link href="/blog" className="text-sm font-medium text-tide">All articles →</Link>
+          </div>
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            {posts.slice(0, 3).map((p) => <PostCard key={p.slug} post={p} />)}
+          </div>
+        </div>
+      </section>
 
       <section className="mx-auto grid max-w-7xl gap-16 px-5 py-24 lg:grid-cols-2 lg:px-8">
         <div id="faq">

@@ -28,6 +28,7 @@ export default function Footer() {
             <li><Link href="/services" className="hover:text-shell">Services</Link></li>
             <li><Link href="/medication-management" className="hover:text-shell">Medication Management</Link></li>
             <li><Link href="/team" className="hover:text-shell">Our Team</Link></li>
+            <li><Link href="/blog" className="hover:text-shell">Words from Our Therapists</Link></li>
             <li><Link href="/faq" className="hover:text-shell">FAQ</Link></li>
             <li><Link href="/contact" className="hover:text-shell">Contact</Link></li>
             <li><Link href="/careers" className="hover:text-shell">Careers</Link></li>
@@ -36,7 +37,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 px-5 pb-8 text-xs text-shell/50 sm:flex-row lg:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 px-5 pb-24 text-xs sm:pb-8 text-shell/65 sm:flex-row lg:px-8">
         <p>© {new Date().getFullYear()} {site.name}</p>
         <p>Website by <a href="https://tridentmediamanagement.com" className="hover:text-shell">Trident Media Management</a></p>
       </div>

@@ -9,6 +9,7 @@ const nav = [
   { href: "/medication-management", label: "Medication Management" },
   { href: "/team", label: "Our Team" },
   { href: "/find-your-therapist", label: "Find Your Therapist" },
+  { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -18,7 +19,7 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-ink/5 bg-shell/90 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 lg:px-8">
         <Link href="/" aria-label={site.name} onClick={() => setOpen(false)}><Logo /></Link>
-        <nav className="hidden items-center gap-7 whitespace-nowrap text-[0.92rem] text-ink/75 xl:flex">
+        <nav className="hidden items-center gap-6 whitespace-nowrap text-[0.92rem] text-ink/75 xl:flex">
           {nav.map((n) => <Link key={n.href} href={n.href} className="transition hover:text-ink">{n.label}</Link>)}
         </nav>
         <div className="flex items-center gap-3">

@@ -30,7 +30,7 @@ export default function Faq() {
           <div className="rounded-3xl bg-sand p-8">
             <h2 className="font-display text-2xl">Insurance we accept</h2>
             <ul className="mt-4 space-y-2 text-ink/75">{insurers.map((i) => <li key={i}>{i}</li>)}</ul>
-            <p className="mt-4 text-sm text-ink/55">Discounted self-pay rate available. Credit cards accepted.</p>
+            <p className="mt-4 text-sm text-ink/65">Discounted self-pay rate available. Credit cards accepted.</p>
           </div>
           <div className="rounded-3xl bg-white p-8 ring-1 ring-ink/5">
             <h2 className="font-display text-2xl">Concerns we treat</h2>
