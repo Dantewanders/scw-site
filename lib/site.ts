@@ -19,6 +19,8 @@ export const site = {
 export const logo = "/img/logo.png";
 export const logoWhite = "/img/logo-white.png";
 export const heroImage = "/img/scenes/hero-beach.webp";
+export const heroVideo = "/img/hero.mp4";
+export const heroPoster = "/img/hero-poster.webp";
 
 export const insurers = ["Aetna", "Blue Cross Blue Shield", "Cigna / Evernorth", "Optum / United", "Medicare", "TRICARE East", "Ambetter", "First Health"];
 

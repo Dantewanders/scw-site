@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import AppointmentForm from "@/components/AppointmentForm";
-import { faqs, heroImage, insurers, services, site, team } from "@/lib/site";
+import HeroVideo from "@/components/HeroVideo";
+import { faqs, heroPoster, heroVideo, insurers, services, site, team } from "@/lib/site";
 
 const steps = [
   { n: "01", t: "Reach out", d: "Request an appointment online or call. It takes about two minutes." },
@@ -43,9 +44,9 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="relative w-full">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-gradient-to-br from-tide to-ink lg:aspect-[4/5] lg:rounded-[2.5rem]">
-              <Image src={heroImage} alt="A woman reading on the beach at sunset" fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+          <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
+            <div className="relative aspect-[9/14] overflow-hidden rounded-[2rem] bg-gradient-to-br from-tide to-ink lg:rounded-[2.5rem]">
+              <HeroVideo src={heroVideo} poster={heroPoster} />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/50 via-transparent to-transparent" />
               <div className="absolute inset-x-6 bottom-6 rounded-2xl bg-shell/90 p-5 backdrop-blur">
                 <p className="font-display text-lg leading-snug">&ldquo;Where healing begins.&rdquo;</p>
